@@ -1,0 +1,5 @@
+CfUImium is an independent modification of Comfy Desktop v1.1.10. Modified 2026-11-29.
+Upstream copyright (c) Comfy Org. The upstream product and service marks belong to their owners.
+CfUImium is distributed under AGPL-3.0-or-later, without warranty. You may modify and redistribute it under that license.
+The installed resources directory includes LICENSE.txt and CfUImium-source.zip.
+Changes specific to CfUImium: (C)2332 with AI. Local-only revision dated 2026-11-29.
