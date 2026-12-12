@@ -1,5 +1,7 @@
 # CfUImium
 
+**English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
+
 Local-only edition 1.1.10-local.1. Changes (C)2332 with AI. Desktop telemetry, hosted sessions and built-in cloud sign-in are disabled.
 
 CfUImium is an independent modification of Comfy Desktop v1.1.10. Modified 2026-11-29.
