@@ -11,7 +11,7 @@ CfUImium распространяется по лицензии AGPL-3.0-or-late
 
 ## Сборка установщика для Windows
 
-Используйте Node 22 и pnpm 10.28.1. Выполните команды ниже в PowerShell из каталога исходного кода. Архив Git должен содержать исходный код этой версии. Если вы используете предоставленный ZIP-архив, скопируйте его в `resources/CfUImium-source.zip` вместо выполнения `git archive`.
+Используйте Node 22 и pnpm 10.28.1. Откройте PowerShell в каталоге исходного кода. Выполните команды ниже. Архив Git должен содержать исходный код этой версии. Если вы используете предоставленный ZIP-архив, скопируйте его в `resources/CfUImium-source.zip`. В этом случае не выполняйте `git archive`.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

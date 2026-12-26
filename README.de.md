@@ -11,7 +11,7 @@ Das installierte Ressourcenverzeichnis enthält `LICENSE.txt` und `CfUImium-sour
 
 ## Windows-Installationsprogramm erstellen
 
-Verwende Node 22 und pnpm 10.28.1. Führe die folgenden Befehle in PowerShell im Quellcodeverzeichnis aus. Das Git-Archiv muss den Quellcode dieser Version enthalten. Wenn du die bereitgestellte ZIP-Datei verwendest, kopiere sie nach `resources/CfUImium-source.zip`, statt `git archive` auszuführen.
+Verwende Node 22 und pnpm 10.28.1. Öffne PowerShell im Quellcodeverzeichnis. Führe die folgenden Befehle aus. Das Git-Archiv muss den Quellcode dieser Version enthalten. Wenn du die bereitgestellte ZIP-Datei verwendest, kopiere sie nach `resources/CfUImium-source.zip`. Führe in diesem Fall `git archive` nicht aus.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

@@ -11,7 +11,7 @@ Thư mục tài nguyên sau khi cài đặt có `LICENSE.txt` và `CfUImium-sour
 
 ## Tạo bộ cài đặt cho Windows
 
-Dùng Node 22 và pnpm 10.28.1. Chạy các lệnh sau bằng PowerShell trong thư mục mã nguồn. Tệp lưu trữ Git phải chứa mã nguồn của phiên bản này. Nếu bắt đầu từ tệp ZIP được cung cấp, hãy chép tệp đó vào `resources/CfUImium-source.zip` thay vì chạy `git archive`.
+Dùng Node 22 và pnpm 10.28.1. Mở PowerShell trong thư mục mã nguồn. Chạy các lệnh sau. Tệp lưu trữ Git phải chứa mã nguồn của phiên bản này. Nếu dùng tệp ZIP được cung cấp, hãy chép tệp đó vào `resources/CfUImium-source.zip`. Trong trường hợp này, không chạy `git archive`.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

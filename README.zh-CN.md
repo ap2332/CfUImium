@@ -11,7 +11,7 @@ CfUImium 按 AGPL-3.0-or-later 分发，不提供任何保证。你可以按该�
 
 ## 构建 Windows 安装程序
 
-请使用 Node 22 和 pnpm 10.28.1。在源代码目录下使用 PowerShell 执行以下命令。Git 归档必须包含此版本的源代码。如果从附带的 ZIP 开始，请将该 ZIP 复制到 `resources/CfUImium-source.zip`，不要运行 `git archive`。
+使用 Node 22 和 pnpm 10.28.1。在源代码目录中打开 PowerShell。执行下列命令。Git 归档必须包含此版本的源代码。如果使用随附的 ZIP，请将其复制到 `resources/CfUImium-source.zip`。在此情况下，不要运行 `git archive`。
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

@@ -11,7 +11,7 @@ CfUImium은 보증 없이 AGPL-3.0-or-later에 따라 배포됩니다. 해당 �
 
 ## Windows 설치 프로그램 빌드
 
-Node 22와 pnpm 10.28.1을 사용하세요. 소스 디렉터리에서 PowerShell로 다음 명령을 실행합니다. Git 아카이브에는 이 버전의 소스가 들어 있어야 합니다. 제공된 ZIP으로 시작한다면 `git archive`를 실행하지 말고 ZIP을 `resources/CfUImium-source.zip`에 복사하세요.
+Node 22와 pnpm 10.28.1을 사용하세요. 소스 디렉터리에서 PowerShell을 여세요. 다음 명령을 실행하세요. Git 아카이브에는 이 버전의 소스 코드가 들어 있어야 합니다. 제공된 ZIP을 사용하는 경우 `resources/CfUImium-source.zip`에 복사하세요. 이 경우 `git archive`는 실행하지 마세요.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

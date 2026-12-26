@@ -11,7 +11,7 @@ CfUImium は AGPL-3.0-or-later に基づき、無保証で配布されます。�
 
 ## Windows 用インストーラーをビルドする
 
-Node 22 と pnpm 10.28.1 を使用します。ソースディレクトリで PowerShell を開き、以下を実行してください。Git アーカイブには、このバージョンのソースコードが含まれている必要があります。提供された ZIP を使う場合は、`git archive` を実行せず、その ZIP を `resources/CfUImium-source.zip` にコピーしてください。
+Node 22 と pnpm 10.28.1 を使用してください。ソースディレクトリで PowerShell を開きます。以下のコマンドを実行してください。Git アーカイブには、このバージョンのソースコードが必要です。提供された ZIP を使う場合は、その ZIP を `resources/CfUImium-source.zip` にコピーしてください。この場合、`git archive` は実行しないでください。
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

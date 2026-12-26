@@ -2,16 +2,16 @@
 
 **English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-Local-only edition 1.1.10-local.1. Changes (C)2332 with AI. Desktop telemetry, hosted sessions and built-in cloud sign-in are disabled.
+This local-only edition is version 1.1.10-local.1. Changes (C)2332 with AI. This edition disables desktop telemetry, hosted sessions, and built-in cloud sign-in.
 
-CfUImium is an independent modification of Comfy Desktop v1.1.10. Modified 2026-11-29.
+CfUImium is an independent modification of Comfy Desktop v1.1.10. Date of modification: 2026-11-29.
 Upstream copyright (c) Comfy Org. The upstream product and service marks belong to their owners.
-CfUImium is distributed under AGPL-3.0-or-later, without warranty. You may modify and redistribute it under that license.
+CfUImium has the AGPL-3.0-or-later license. It has no warranty. You may modify and redistribute it under that license.
 The installed resources directory includes LICENSE.txt and CfUImium-source.zip.
 
 ## Building the Windows installer
 
-Use Node 22 and pnpm 10.28.1. Run the following in the source directory with PowerShell. The Git archive must contain this version of the source. If starting from the provided ZIP, copy that ZIP to resources/CfUImium-source.zip instead of running git archive.
+Use Node 22 and pnpm 10.28.1. Open PowerShell in the source directory. Run the commands below. Make sure that the Git archive contains the source for this version. If you use the supplied ZIP, copy it to `resources/CfUImium-source.zip`. In this case, do not run `git archive`.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

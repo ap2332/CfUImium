@@ -11,7 +11,7 @@ Kurulumdaki kaynak dizini `LICENSE.txt` ve `CfUImium-source.zip` dosyalarını i
 
 ## Windows yükleyicisini derleme
 
-Node 22 ve pnpm 10.28.1 kullanın. Aşağıdaki komutları kaynak kod dizininde PowerShell ile çalıştırın. Git arşivi bu sürümün kaynak kodunu içermelidir. Sağlanan ZIP ile başlıyorsanız `git archive` çalıştırmak yerine ZIP dosyasını `resources/CfUImium-source.zip` konumuna kopyalayın.
+Node 22 ve pnpm 10.28.1 kullanın. PowerShell'i kaynak kod dizininde açın. Aşağıdaki komutları çalıştırın. Git arşivi bu sürümün kaynak kodunu içermelidir. Sağlanan ZIP'i kullanıyorsanız dosyayı `resources/CfUImium-source.zip` konumuna kopyalayın. Bu durumda `git archive` komutunu çalıştırmayın.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

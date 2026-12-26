@@ -11,7 +11,7 @@ La directory delle risorse dell’installazione contiene `LICENSE.txt` e `CfUImi
 
 ## Compilare il programma di installazione per Windows
 
-Usa Node 22 e pnpm 10.28.1. Esegui i comandi seguenti in PowerShell dalla directory del codice sorgente. L’archivio Git deve contenere il codice sorgente di questa versione. Se parti dal file ZIP fornito, copialo in `resources/CfUImium-source.zip` anziché eseguire `git archive`.
+Usa Node 22 e pnpm 10.28.1. Apri PowerShell nella directory del codice sorgente. Esegui i comandi seguenti. L’archivio Git deve contenere il codice sorgente di questa versione. Se usi lo ZIP fornito, copialo in `resources/CfUImium-source.zip`. In questo caso, non eseguire `git archive`.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

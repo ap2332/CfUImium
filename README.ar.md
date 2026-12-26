@@ -11,7 +11,7 @@ CfUImium تعديل مستقل لـ Comfy Desktop v1.1.10، بتاريخ 29 نو
 
 ## بناء برنامج التثبيت لنظام Windows
 
-استخدم Node 22 وpnpm 10.28.1. شغّل الأوامر التالية باستخدام PowerShell من مجلد الشيفرة المصدرية. يجب أن يضم أرشيف Git الشيفرة المصدرية لهذا الإصدار. إذا بدأت بملف ZIP المرفق، فانسخه إلى `resources/CfUImium-source.zip` بدلًا من تشغيل `git archive`.
+استخدم Node 22. استخدم pnpm 10.28.1. افتح PowerShell في مجلد الشيفرة المصدرية. شغّل الأوامر التالية. يجب أن يتضمن أرشيف Git الشيفرة المصدرية لهذا الإصدار. إذا بدأت بملف ZIP المرفق، فانسخه إلى `resources/CfUImium-source.zip`. لا تشغّل `git archive` في هذه الحالة.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD

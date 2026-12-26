@@ -11,7 +11,7 @@ Direktori sumber daya setelah pemasangan berisi `LICENSE.txt` dan `CfUImium-sour
 
 ## Membangun penginstal Windows
 
-Gunakan Node 22 dan pnpm 10.28.1. Jalankan perintah berikut dengan PowerShell dari direktori kode sumber. Arsip Git harus berisi kode sumber untuk versi ini. Jika menggunakan ZIP yang disediakan, salin ZIP tersebut ke `resources/CfUImium-source.zip` alih-alih menjalankan `git archive`.
+Gunakan Node 22 dan pnpm 10.28.1. Buka PowerShell di direktori kode sumber. Jalankan perintah berikut. Arsip Git harus berisi kode sumber versi ini. Jika menggunakan ZIP yang disediakan, salin ke `resources/CfUImium-source.zip`. Dalam hal ini, jangan jalankan `git archive`.
 
 ```powershell
 git archive --format=zip -o resources/CfUImium-source.zip HEAD
